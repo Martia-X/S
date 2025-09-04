@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <title>Solmaz Planner</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <nav class="nav">
+    <a href="#/dashboard">داشبورد</a>
+    <a href="#/daily">روزانه</a>
+    <a href="#/weekly">هفتگی</a>
+    <a href="#/monthly">ماهانه</a>
+    <a href="#/tasks">کارها</a>
+    <a href="#/habits">عادت‌ها</a>
+    <a href="#/goals">اهداف</a>
+    <a href="#/journal">ژورنال</a>
+    <a href="#/health">سلامت</a>
+    <a href="#/nutrition">تغذیه</a>
+    <a href="#/fitness">ورزش</a>
+    <a href="#/language">زبان</a>
+    <a href="#/finance">مالی</a>
+    <a href="#/settings">تنظیمات</a>
+  </nav>
+
+  <main>
+    <section id="view-dashboard" class="view active">
+      <h1>داشبورد</h1>
+      <canvas id="waterChart"></canvas>
+      <canvas id="habitChart"></canvas>
+      <canvas id="calChartDay"></canvas>
+      <canvas id="calChartWeek"></canvas>
+    </section>
+
+    <section id="view-daily" class="view"><h1>روزانه</h1></section>
+    <section id="view-weekly" class="view"><h1>هفتگی</h1></section>
+    <section id="view-monthly" class="view"><h1>ماهانه</h1></section>
+    <section id="view-tasks" class="view"><h1>کارها</h1></section>
+    <section id="view-habits" class="view"><h1>عادت‌ها</h1></section>
+    <section id="view-goals" class="view"><h1>اهداف</h1></section>
+    <section id="view-journal" class="view"><h1>ژورنال</h1></section>
+    <section id="view-health" class="view"><h1>سلامت</h1></section>
+    <section id="view-nutrition" class="view"><h1>تغذیه</h1><canvas id="netCalChart"></canvas></section>
+    <section id="view-fitness" class="view"><h1>ورزش</h1><canvas id="burnChart"></canvas></section>
+    <section id="view-language" class="view"><h1>زبان</h1><canvas id="langChart"></canvas></section>
+    <section id="view-finance" class="view"><h1>مالی</h1><canvas id="finPie"></canvas><canvas id="finLine"></canvas></section>
+    <section id="view-settings" class="view"><h1>تنظیمات</h1></section>
+  </main>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

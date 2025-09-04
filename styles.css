@@ -1,0 +1,34 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #fffdfc;
+  direction: rtl;
+  text-align: right;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  background: #8fd3fe;
+}
+.nav a {
+  padding: 10px;
+  color: #fff;
+  text-decoration: none;
+}
+.nav a.active {
+  background: #ff9ecd;
+}
+
+.view {
+  display: none;
+  padding: 20px;
+}
+.view.active {
+  display: block;
+}
+
+canvas {
+  max-width: 400px;
+  margin: 20px 0;
+}
